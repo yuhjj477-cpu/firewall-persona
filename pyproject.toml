@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "personal-firewall"
+version = "0.1.0"
+description = "A defensive personal firewall manager and connection monitor."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "psutil>=5.9.0",
+]
+
+[project.scripts]
+pfw = "personal_firewall.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["personal_firewall*"]
